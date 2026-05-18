@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>飞扬的小鸟 🐥</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-wrapper">
+    <canvas id="gameCanvas" aria-label="飞扬的小鸟游戏画布"></canvas>
+
+    <div id="startScreen" class="overlay screen-active">
+      <div class="card">
+        <div class="title-emoji">🐥</div>
+        <h1>飞扬的小鸟</h1>
+        <p class="hint">点击屏幕或按空格键起飞</p>
+        <button id="startBtn" class="btn-primary" type="button">开始游戏</button>
+      </div>
+    </div>
+
+    <div id="gameOverScreen" class="overlay">
+      <div class="card">
+        <div class="title-emoji">😢</div>
+        <h1>游戏结束</h1>
+        <p class="score-label">得分</p>
+        <p id="finalScore" class="final-score">0</p>
+        <p id="bestScoreDisplay" class="best-score">最高分：0</p>
+        <button id="restartBtn" class="btn-primary" type="button">再玩一次</button>
+      </div>
+    </div>
+
+    <div id="scoreHud" class="score-hud hidden">0</div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
